@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0D0042" />
-    <title>WINGS • Regional Igor Mota — 34 Bases</title>
+    <title>WINGS • Regional Igor Mota — 34 Bases | Edição Diretor 2026</title>
     <style>
       :root {
         color-scheme: dark;
@@ -15,6 +15,7 @@
         --sky: #8fd3ff;
         --white: #ffffff;
         --lilac: #cfc8fb;
+        --red: #ff3b5f;
       }
       * { box-sizing: border-box; }
       html, body { margin: 0; padding: 0; }
@@ -29,54 +30,42 @@
         background-attachment: fixed;
         -webkit-font-smoothing: antialiased;
       }
-      main { width: min(1040px, 100%); margin: 0 auto; padding: 22px 16px calc(36px + env(safe-area-inset-bottom)); }
+      main { width: min(1060px, 100%); margin: 0 auto; padding: 22px 16px calc(36px + env(safe-area-inset-bottom)); }
       .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: 0.16em; font-size: 13px; }
       .brand-mark { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; color: var(--night); background: linear-gradient(145deg, var(--glow), var(--yellow)); font-size: 18px; }
       .brand small { color: var(--lilac); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; margin-left: 2px; }
       .eyebrow { margin-top: 26px; color: var(--yellow); font-size: 10.5px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; }
-      h1 { margin: 8px 0 0; font-size: clamp(32px, 8vw, 60px); line-height: 1.02; letter-spacing: -0.04em; font-weight: 800; }
+      h1 { margin: 8px 0 0; font-size: clamp(32px, 8vw, 62px); line-height: 1.02; letter-spacing: -0.04em; font-weight: 800; }
       h1 span { color: var(--yellow); }
-      .subtitle { margin: 12px 0 0; color: var(--lilac); font-size: clamp(13px, 3.6vw, 16.5px); line-height: 1.5; font-weight: 500; max-width: 720px; }
+      .subtitle { margin: 12px 0 0; color: var(--lilac); font-size: clamp(13px, 3.6vw, 16.5px); line-height: 1.5; font-weight: 500; max-width: 800px; }
       .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-      .pill { padding: 8px 12px; border-radius: 999px; border: 1px solid rgba(255, 215, 94, 0.32); background: rgba(13, 0, 66, 0.55); color: var(--glow); font-size: 11px; font-weight: 700; letter-spacing: 0.04em; }
-      .pill.blue { border-color: rgba(143, 211, 255, 0.34); color: var(--sky); }
-      .pill.lilac { border-color: rgba(169, 164, 238, 0.32); color: var(--lilac); }
-      .section-title { margin: 32px 0 12px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--lilac); display: flex; align-items: center; gap: 10px; }
+      .pill { padding: 8px 12px; border-radius: 999px; border: 1px solid rgba(255, 215, 94, 0.36); background: rgba(242, 183, 5, 0.1); color: var(--glow); font-size: 11px; font-weight: 700; letter-spacing: 0.04em; }
+      .pill.blue { border-color: rgba(143, 211, 255, 0.34); background: rgba(143, 211, 255, 0.09); color: var(--sky); }
+      .pill.lilac { border-color: rgba(169, 164, 238, 0.32); background: rgba(169, 164, 238, 0.08); color: var(--lilac); }
+      .pill.red { border-color: rgba(255, 59, 95, 0.34); background: rgba(255, 59, 95, 0.09); color: #ff9aad; }
+      .section-title { margin: 34px 0 12px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--lilac); display: flex; align-items: center; gap: 10px; }
       .section-title b { color: var(--glow); font-weight: 800; }
-      .card { margin-top: 14px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.16); background: rgba(13, 0, 66, 0.86); box-shadow: 0 26px 64px rgba(4, 0, 32, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.09); }
+      .card { margin-top: 12px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.16); background: rgba(13, 0, 66, 0.86); box-shadow: 0 26px 64px rgba(4, 0, 32, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.09); }
+      .card.feature { border-color: rgba(255, 215, 94, 0.34); box-shadow: 0 30px 74px rgba(4, 0, 32, 0.55), 0 0 0 1px rgba(255, 215, 94, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.1); }
       video { display: block; width: 100%; height: auto; background: #0d0042; }
       .player-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 13px 15px; }
       .player-bar strong { font-size: 14px; display: block; }
       .player-bar span { color: var(--lilac); font-size: 11.5px; font-weight: 600; }
       .btn { appearance: none; border: 1px solid rgba(255, 215, 94, 0.42); background: rgba(242, 183, 5, 0.14); color: var(--glow); text-decoration: none; font: inherit; font-size: 12.5px; font-weight: 800; padding: 10px 14px; border-radius: 999px; white-space: nowrap; display: inline-block; }
-      .btn.blue { border-color: rgba(143, 211, 255, 0.42); background: rgba(143, 211, 255, 0.12); color: var(--sky); }
-      .mobile-card { display: flex; flex-wrap: wrap; gap: 22px; align-items: center; padding: 20px; margin-top: 14px; border-radius: 24px; border: 1px solid rgba(255, 255, 255, 0.16); background: rgba(13, 0, 66, 0.86); box-shadow: 0 26px 64px rgba(4, 0, 32, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.09); }
-      .phone { flex: 0 0 auto; width: min(280px, 78vw); border-radius: 34px; padding: 8px; background: linear-gradient(160deg, #2a22b8, #0d0042); border: 1px solid rgba(255, 215, 94, 0.32); box-shadow: 0 22px 50px rgba(4, 0, 32, 0.55); margin: 0 auto; }
-      .phone video { border-radius: 26px; aspect-ratio: 9 / 16; object-fit: cover; }
-      .mobile-copy { flex: 1 1 300px; min-width: 250px; }
-      .mobile-copy h2 { margin: 0; font-size: clamp(22px, 5vw, 30px); letter-spacing: -0.035em; line-height: 1.1; }
-      .mobile-copy h2 span { color: var(--sky); }
-      .mobile-copy p { margin: 10px 0 0; color: var(--lilac); font-size: 13.5px; line-height: 1.5; font-weight: 500; }
-      .mobile-copy ul { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 7px; }
-      .mobile-copy li { color: var(--lilac); font-size: 13px; font-weight: 600; display: flex; gap: 8px; align-items: baseline; }
-      .mobile-copy li::before { content: "◆"; color: var(--yellow); font-size: 9px; }
-      .mobile-copy .btn { margin-top: 16px; }
-      .trailer-card { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; padding: 18px; margin-top: 14px; border-radius: 24px; border: 1px solid rgba(255, 255, 255, 0.14); background: rgba(13, 0, 66, 0.76); box-shadow: 0 20px 48px rgba(4, 0, 32, 0.4); }
-      .trailer-card video { width: 100%; border-radius: 16px; }
-      .trailer-video { flex: 1 1 320px; min-width: 250px; }
-      .trailer-copy { flex: 1 1 260px; min-width: 240px; }
-      .trailer-copy h2 { margin: 0; font-size: 24px; letter-spacing: -0.03em; line-height: 1.1; }
-      .trailer-copy h2 span { color: var(--glow); }
-      .trailer-copy p { margin: 9px 0 0; color: var(--lilac); font-size: 13.5px; line-height: 1.5; font-weight: 500; }
-      .trailer-copy .btn { margin-top: 14px; }
+      .chips { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 14px; }
+      @media (min-width: 760px) { .chips { grid-template-columns: repeat(5, 1fr); } }
+      .chip { border-radius: 14px; padding: 10px 11px; background: rgba(13, 0, 66, 0.66); border: 1px solid rgba(169, 164, 238, 0.18); }
+      .chip b { display: block; color: var(--glow); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.3; }
+      .chip span { display: block; margin-top: 4px; color: var(--lilac); font-size: 11.5px; font-weight: 500; line-height: 1.38; }
+      .notice { margin-top: 12px; padding: 12px 14px; border-radius: 16px; border: 1px solid rgba(143, 211, 255, 0.3); background: rgba(143, 211, 255, 0.08); color: var(--lilac); font-size: 12.5px; line-height: 1.55; }
+      .notice b { color: var(--white); }
+      .notice.warn { border-color: rgba(255, 59, 95, 0.32); background: rgba(255, 59, 95, 0.07); }
       .grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
       @media (min-width: 700px) { .grid { grid-template-columns: repeat(3, 1fr); } }
       .shot { display: block; overflow: hidden; border-radius: 18px; border: 1px solid rgba(255, 255, 255, 0.14); background: rgba(13, 0, 66, 0.86); text-decoration: none; color: inherit; box-shadow: 0 16px 38px rgba(4, 0, 32, 0.36); }
       .shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
-      .shot.vertical img { aspect-ratio: 9 / 16; object-fit: cover; }
       .shot span { display: flex; justify-content: space-between; gap: 10px; padding: 11px 13px; font-size: 12px; font-weight: 700; color: var(--white); }
       .shot small { color: var(--yellow); font-weight: 700; font-size: 10.5px; letter-spacing: 0.06em; white-space: nowrap; }
-      .notice { margin-top: 14px; padding: 12px 14px; border-radius: 16px; border: 1px solid rgba(143, 211, 255, 0.3); background: rgba(143, 211, 255, 0.09); color: var(--lilac); font-size: 12.5px; line-height: 1.5; }
       footer { margin-top: 30px; color: rgba(207, 200, 251, 0.68); font-size: 11px; line-height: 1.55; }
     </style>
   </head>
@@ -87,109 +76,110 @@
         <div>WINGS <small>Regional Igor Mota</small></div>
       </div>
 
-      <div class="eyebrow">Edição executiva 2026 • V2</div>
+      <div class="eyebrow">Edição Diretor • Dados oficiais 2026</div>
       <h1>34 bases.<br /><span>Uma rede por inteiro.</span></h1>
       <p class="subtitle">
-        A V2 aprofunda as 34 bases da Regional Igor Mota: quem são, onde estão, quanto movimentam,
-        quem lidera e como OTP e NPS andam juntos em cada base. Disponível em 16:9 e em versão vertical para celular.
+        A V3 agora usa os <b>dados oficiais de 2026</b>: 7 coordenações, 34 bases e a série mensal
+        consolidada. São 2 min 51 s em 10 blocos, com zoom por coordenação, retratos das bases,
+        ranking, qualidade, quadrante de gestão, 2026 em cinco beats, voo panorâmico lento e fechamento.
       </p>
       <div class="pill-row">
-        <span class="pill">V2 16:9 • 64,8 s</span>
-        <span class="pill blue">V2 celular 9:16 • 44,2 s</span>
-        <span class="pill lilac">Trailer V1 • 24 s</span>
+        <span class="pill">V3 Edição Diretor • 16:9 • 2 min 51 s</span>
+        <span class="pill blue">7 coordenações • 34 bases</span>
+        <span class="pill blue">68.943 voos • 10.266.516 passageiros</span>
+        <span class="pill lilac">OTP 63,7% • NPS 70,8</span>
       </div>
 
-      <div class="section-title"><b>01</b> V2 — Edição Executiva Estendida • 16:9</div>
-      <div class="card">
-        <video controls playsinline preload="metadata" poster="v2-bases.png">
-          <source src="RegionalIgorMota34Bases.mp4" type="video/mp4" />
+      <div class="section-title"><b>01</b> V3 — Edição Diretor • 16:9 • dados oficiais</div>
+      <div class="card feature">
+        <video controls playsinline preload="metadata" poster="v3-zoom-beatriz.png">
+          <source src="RegionalIgorMotaDirectorCut.mp4" type="video/mp4" />
         </video>
         <div class="player-bar">
           <div>
-            <strong>As 34 bases, uma a uma</strong>
-            <span>1920×1080 • 30 fps • 64,8 s • vinheta + 6 cenas</span>
+            <strong>As 34 bases, uma rede por inteiro</strong>
+            <span>1920×1080 • 30 fps • 2 min 51 s • vinheta + 10 blocos • dados oficiais 2026</span>
           </div>
-          <a class="btn" href="RegionalIgorMota34Bases.mp4" download>Baixar MP4</a>
+          <a class="btn" href="RegionalIgorMotaDirectorCut.mp4" download>Baixar MP4</a>
         </div>
+      </div>
+
+      <div class="chips">
+        <div class="chip"><b>01 · Abertura</b><span>34 bases acendem em onda; 68.943 voos e 10.266.516 passageiros</span></div>
+        <div class="chip"><b>02 · Zoom por coordenação</b><span>As 7 coordenações, com bases, voos, passageiros, OTP e NPS médios</span></div>
+        <div class="chip"><b>03 · As 34 bases</b><span>Lista completa por coordenação, com voos, passageiros e os 8 polos da rota</span></div>
+        <div class="chip"><b>04 · Retratos</b><span>POA, CWB, CNF, CXJ, VCP e DOU em zoom local e comparação com as médias</span></div>
+        <div class="chip"><b>05 · Ranking</b><span>Top 10 passageiros e voos; Top 10 = 79,1% dos passageiros; 8 polos = 64,8% dos voos</span></div>
+        <div class="chip"><b>06 · Qualidade</b><span>Dispersão OTP × NPS das 32 bases com dados e correlação +0,487</span></div>
+        <div class="chip"><b>07 · Gestão</b><span>12 bases abaixo das médias = 49,2% dos passageiros e 48,5% dos voos</span></div>
+        <div class="chip"><b>08 · 2026 em beats</b><span>Ano, Mar (pico de qualidade), Jul (pico de demanda), H1→H2 e síntese</span></div>
+        <div class="chip"><b>09 · Voo lento</b><span>8 polos com pausa longa em cada base e cards enriquecidos</span></div>
+        <div class="chip"><b>10 · Fechamento</b><span>Três teses executivas, KPIs oficiais e assinatura WINGS</span></div>
       </div>
       <div class="notice">
-        Inclui a vinheta WINGS de abertura, a lista completa das 34 bases, ranking de passageiros e voos,
-        dispersão OTP × NPS por base, voo panorâmico com pausa em cada polo e a correlação mensal de 2026.
+        <b>Dados oficiais 2026, sem preenchimento de lacunas.</b> São José dos Campos (SJK) tem 4 voos e
+        440 passageiros, mas não tem OTP/NPS informado; Macaé (MEA) está sem voos, passageiros, OTP e NPS.
+        As duas ficam fora das médias, dos quadrantes e da correlação por base (calculados sobre 32 bases).
+        Os dados de 2025 foram removidos: não há série mensal oficial de 2025 neste projeto.
+      </div>
+      <div class="notice warn">
+        <b>Versões anteriores:</b> V1 (trailer de 24 s), V2 16:9 e V2 vertical foram produzidas com dados
+        de trabalho (não oficiais) e saíram desta página. Voltam a ser publicadas somente depois de
+        regeradas com os dados oficiais.
       </div>
 
-      <div class="section-title"><b>02</b> V2 — Edição Celular • 9:16</div>
-      <div class="mobile-card">
-        <div class="phone">
-          <video controls playsinline preload="metadata" poster="v2v-lista.png">
-            <source src="RegionalIgorMota34BasesVertical.mp4" type="video/mp4" />
-          </video>
-        </div>
-        <div class="mobile-copy">
-          <h2>As 34 bases <span>na tela do celular.</span></h2>
-          <p>
-            Corte vertical com a vinheta vertical, leitura rápida e conteúdo pensado para assistir em pé.
-          </p>
-          <ul>
-            <li>Abertura com as 34 bases acesas no mapa</li>
-            <li>Lista completa por coordenação, com voos e passageiros</li>
-            <li>Ranking, concentração e qualidade base a base (OTP × NPS)</li>
-            <li>Fechamento com os quatro KPIs e correlação +0,93</li>
-          </ul>
-          <a class="btn blue" href="RegionalIgorMota34BasesVertical.mp4" download>Baixar MP4 vertical</a>
-        </div>
-      </div>
-
-      <div class="section-title"><b>03</b> Trailer V1 • 24 s</div>
-      <div class="trailer-card">
-        <div class="trailer-video">
-          <video controls playsinline preload="metadata" poster="cena1-capilaridade.png">
-            <source src="RegionalIgorMotaVideo.mp4" type="video/mp4" />
-          </video>
-        </div>
-        <div class="trailer-copy">
-          <h2>O trailer que <span>abriu o caminho.</span></h2>
-          <p>
-            O primeiro corte de 24 s com as 3 cenas originais: capilaridade das 34 bases, voo panorâmico pelos 8 polos e a correlação OTP × NPS.
-          </p>
-          <a class="btn" href="RegionalIgorMotaVideo.mp4" download>Baixar trailer</a>
-        </div>
-      </div>
-
-      <div class="section-title"><b>04</b> Frames-chave da V2</div>
+      <div class="section-title"><b>02</b> Frames-chave da V3 • dados oficiais</div>
       <div class="grid">
-        <a class="shot" href="v2-bases.png" target="_blank" rel="noreferrer">
-          <img src="v2-bases.png" alt="Lista completa das 34 bases" />
-          <span>34 bases por coordenação <small>16:9</small></span>
+        <a class="shot" href="v3-zoom-carlini.png" target="_blank" rel="noreferrer">
+          <img src="v3-zoom-carlini.png" alt="Zoom por coordenação — Carlini" />
+          <span>Zoom Carlini <small>02 / 10</small></span>
         </a>
-        <a class="shot" href="v2-ranking.png" target="_blank" rel="noreferrer">
-          <img src="v2-ranking.png" alt="Ranking das 34 bases" />
-          <span>Ranking e concentração <small>16:9</small></span>
+        <a class="shot" href="v3-zoom-beatriz.png" target="_blank" rel="noreferrer">
+          <img src="v3-zoom-beatriz.png" alt="Zoom por coordenação — Beatriz Maria Barbosa" />
+          <span>Zoom Beatriz <small>02 / 10</small></span>
         </a>
-        <a class="shot" href="v2-qualidade.png" target="_blank" rel="noreferrer">
-          <img src="v2-qualidade.png" alt="Dispersão OTP × NPS por base" />
-          <span>Qualidade base a base <small>16:9</small></span>
+        <a class="shot" href="v3-zoom-carlos.png" target="_blank" rel="noreferrer">
+          <img src="v3-zoom-carlos.png" alt="Zoom por coordenação — Carlos Vinicius Esteca" />
+          <span>Zoom Carlos Esteca <small>02 / 10</small></span>
         </a>
-        <a class="shot" href="v2-qualidade.png" target="_blank" rel="noreferrer">
-          <img src="v2-qualidade.png" alt="Dispersão OTP × NPS por base" />
-          <span>Qualidade base a base <small>16:9</small></span>
+        <a class="shot" href="v3-bases.png" target="_blank" rel="noreferrer">
+          <img src="v3-bases.png" alt="As 34 bases por coordenação" />
+          <span>As 34 bases <small>03 / 10</small></span>
         </a>
-        <a class="shot" href="v2-voo.png" target="_blank" rel="noreferrer">
-          <img src="v2-voo.png" alt="Voo panorâmico pausado em Florianópolis" />
-          <span>Voo com pausa nos polos <small>16:9</small></span>
+        <a class="shot" href="v3-retrato-dou.png" target="_blank" rel="noreferrer">
+          <img src="v3-retrato-dou.png" alt="Retrato da base DOU — Dourados" />
+          <span>Retrato DOU <small>04 / 10</small></span>
         </a>
-        <a class="shot vertical" href="v2v-lista.png" target="_blank" rel="noreferrer">
-          <img src="v2v-lista.png" alt="Lista das 34 bases na versão vertical" />
-          <span>Lista das 34 bases <small>9:16</small></span>
+        <a class="shot" href="v3-ranking.png" target="_blank" rel="noreferrer">
+          <img src="v3-ranking.png" alt="Ranking das 34 bases e concentração" />
+          <span>Ranking &amp; concentração <small>05 / 10</small></span>
         </a>
-        <a class="shot vertical" href="v2v-qualidade.png" target="_blank" rel="noreferrer">
-          <img src="v2v-qualidade.png" alt="Qualidade base a base na versão vertical" />
-          <span>OTP × NPS no celular <small>9:16</small></span>
+        <a class="shot" href="v3-qualidade.png" target="_blank" rel="noreferrer">
+          <img src="v3-qualidade.png" alt="Dispersão OTP × NPS das 32 bases com dados" />
+          <span>Qualidade base a base <small>06 / 10</small></span>
+        </a>
+        <a class="shot" href="v3-gestao.png" target="_blank" rel="noreferrer">
+          <img src="v3-gestao.png" alt="Quadrante de gestão — 12 bases abaixo das médias" />
+          <span>Quadrante de gestão <small>07 / 10</small></span>
+        </a>
+        <a class="shot" href="v3-2026-semestre.png" target="_blank" rel="noreferrer">
+          <img src="v3-2026-semestre.png" alt="2026 — balanço do 1º para o 2º semestre" />
+          <span>2026 • 1º → 2º semestre <small>08 / 10</small></span>
+        </a>
+        <a class="shot" href="v3-voo.png" target="_blank" rel="noreferrer">
+          <img src="v3-voo.png" alt="Voo panorâmico lento — base em foco FLN" />
+          <span>Voo panorâmico lento <small>09 / 10</small></span>
+        </a>
+        <a class="shot" href="v3-fechamento.png" target="_blank" rel="noreferrer">
+          <img src="v3-fechamento.png" alt="Fechamento executivo" />
+          <span>Fechamento executivo <small>10 / 10</small></span>
         </a>
       </div>
 
       <footer>
-        WINGS • Regional Igor Mota • 34 Bases — Edição Executiva 2026. Paleta índigo, amarelo e azul-céu • Fonte Montserrat.
-        Projeto privado em github.com/leandrofortes10/motion-34-cidades; esta página contém apenas os vídeos e imagens renderizados.
+        WINGS • Regional Igor Mota • 34 Bases — Edição Diretor 2026, dados oficiais. Paleta índigo, amarelo e
+        azul-céu • Fonte Montserrat. Projeto privado em github.com/leandrofortes10/motion-34-cidades; esta
+        página contém apenas os vídeos e imagens renderizados.
       </footer>
     </main>
   </body>
