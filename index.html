@@ -1,0 +1,111 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0D0042" />
+    <title>WINGS • Regional Igor Mota — 34 Bases</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --indigo: #1b0088;
+        --night: #0d0042;
+        --yellow: #f2b705;
+        --glow: #ffd75e;
+        --sky: #8fd3ff;
+        --white: #ffffff;
+        --lilac: #cfc8fb;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        min-height: 100vh;
+        font-family: "Montserrat", "Segoe UI", system-ui, -apple-system, sans-serif;
+        color: var(--white);
+        background:
+          radial-gradient(120% 70% at 90% 0%, rgba(143, 211, 255, 0.22) 0%, rgba(143, 211, 255, 0) 55%),
+          radial-gradient(110% 70% at 0% 100%, rgba(242, 183, 5, 0.16) 0%, rgba(242, 183, 5, 0) 55%),
+          linear-gradient(150deg, var(--indigo) 0%, #14006e 52%, var(--night) 100%);
+        background-attachment: fixed;
+        -webkit-font-smoothing: antialiased;
+      }
+      main { width: min(980px, 100%); margin: 0 auto; padding: 22px 16px calc(34px + env(safe-area-inset-bottom)); }
+      .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: 0.16em; font-size: 13px; }
+      .brand-mark { width: 34px; height: 34px; border-radius: 11px; display: grid; place-items: center; color: var(--night); background: linear-gradient(145deg, var(--glow), var(--yellow)); font-size: 17px; }
+      .brand small { color: var(--lilac); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; margin-left: 2px; }
+      .eyebrow { margin-top: 26px; color: var(--yellow); font-size: 10.5px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; }
+      h1 { margin: 8px 0 0; font-size: clamp(30px, 8vw, 58px); line-height: 1.02; letter-spacing: -0.04em; font-weight: 800; }
+      h1 span { color: var(--yellow); }
+      .subtitle { margin: 12px 0 0; color: var(--lilac); font-size: clamp(13px, 3.6vw, 16px); line-height: 1.5; font-weight: 500; max-width: 660px; }
+      .player { margin-top: 22px; border-radius: 22px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.16); background: rgba(13, 0, 66, 0.9); box-shadow: 0 24px 60px rgba(4, 0, 32, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.09); }
+      video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0d0042; }
+      .player-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 12px 14px; }
+      .player-bar strong { font-size: 13px; }
+      .player-bar span { color: var(--lilac); font-size: 11px; font-weight: 600; }
+      .btn { appearance: none; border: 1px solid rgba(255, 215, 94, 0.42); background: rgba(242, 183, 5, 0.14); color: var(--glow); text-decoration: none; font: inherit; font-size: 12.5px; font-weight: 800; padding: 10px 14px; border-radius: 999px; white-space: nowrap; }
+      .notice { margin-top: 14px; padding: 12px 14px; border-radius: 16px; border: 1px solid rgba(143, 211, 255, 0.3); background: rgba(143, 211, 255, 0.1); color: var(--lilac); font-size: 12.5px; line-height: 1.5; }
+      h2 { margin: 28px 0 12px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--lilac); }
+      .grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+      @media (min-width: 680px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+      .shot { display: block; overflow: hidden; border-radius: 18px; border: 1px solid rgba(255, 255, 255, 0.14); background: rgba(13, 0, 66, 0.86); text-decoration: none; color: inherit; box-shadow: 0 16px 38px rgba(4, 0, 32, 0.36); }
+      .shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+      .shot span { display: flex; justify-content: space-between; gap: 10px; padding: 11px 13px; font-size: 12px; font-weight: 700; color: var(--white); }
+      .shot small { color: var(--yellow); font-weight: 700; font-size: 10.5px; letter-spacing: 0.06em; }
+      footer { margin-top: 28px; color: rgba(207, 200, 251, 0.68); font-size: 11px; line-height: 1.5; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <div class="brand-mark">✈</div>
+        <div>WINGS <small>Regional Igor Mota</small></div>
+      </div>
+
+      <div class="eyebrow">Apresentação executiva • 2026</div>
+      <h1>Regional Igor Mota<br /><span>• 34 Bases</span></h1>
+      <p class="subtitle">
+        Capilaridade nacional, voo panorâmico pelos 8 polos estratégicos e a correlação
+        entre OTP e NPS ao longo de 2026. Duração: 24 segundos.
+      </p>
+
+      <div class="player">
+        <video controls playsinline preload="metadata" poster="cena1-capilaridade.png">
+          <source src="RegionalIgorMotaVideo.mp4" type="video/mp4" />
+        </video>
+        <div class="player-bar">
+          <div>
+            <strong>RegionalIgorMotaVideo</strong><br />
+            <span>1920×1080 • 30 fps • 24 s</span>
+          </div>
+          <a class="btn" href="RegionalIgorMotaVideo.mp4" download>Baixar MP4</a>
+        </div>
+      </div>
+
+      <div class="notice">
+        Dica: gire o celular e toque em tela cheia. O vídeo tem 24 segundos e também pode
+        ser salvo no aparelho pelo botão “Baixar MP4”.
+      </div>
+
+      <h2>Frames-chave</h2>
+      <div class="grid">
+        <a class="shot" href="cena1-capilaridade.png" target="_blank" rel="noreferrer">
+          <img src="cena1-capilaridade.png" alt="Cena 1 — Capilaridade e Escala" />
+          <span>Cena 1 • Capilaridade <small>01/03</small></span>
+        </a>
+        <a class="shot" href="cena2-voo-panoramico.png" target="_blank" rel="noreferrer">
+          <img src="cena2-voo-panoramico.png" alt="Cena 2 — Voo Panorâmico" />
+          <span>Cena 2 • Voo Panorâmico <small>02/03</small></span>
+        </a>
+        <a class="shot" href="cena3-correlacao.png" target="_blank" rel="noreferrer">
+          <img src="cena3-correlacao.png" alt="Cena 3 — Correlação OTP e NPS" />
+          <span>Cena 3 • OTP × NPS <small>03/03</small></span>
+        </a>
+      </div>
+
+      <footer>
+        WINGS • Regional Igor Mota • 34 Bases — apresentação executiva 2026. Paleta
+        índigo, amarelo e azul-céu • Fonte Montserrat.
+      </footer>
+    </main>
+  </body>
+</html>
